@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" role="img" aria-labelledby="title desc">
+  <title id="title">Martin's party in the manner of an embroidered medieval tapestry</title>
+  <desc id="desc">Revellers dance, toast, play music, and tend a grill beneath stars and curling vines.</desc>
+  <defs>
+    <pattern id="cloth" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 2h12M0 8h12M2 0v12M8 0v12" stroke="#806834" stroke-width=".6" opacity=".25"/></pattern>
+    <pattern id="edge" width="96" height="48" patternUnits="userSpaceOnUse"><path d="M0 24 24 2l24 22 24-22 24 22-24 22-24-22-24 22Z" fill="none" stroke="#992d24" stroke-width="8"/><circle cx="48" cy="24" r="7" fill="#183d51"/></pattern>
+    <style>.st{stroke:#17140f;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}.skin{fill:#b9754b}.red{fill:#9b2d23}.blue{fill:#194157}.gold{fill:#c18c36}.thread{fill:none;stroke:#17140f;stroke-width:7;stroke-linecap:round}.face{font:700 32px Georgia;fill:#17140f}.small{font:28px Georgia;fill:#183d51;letter-spacing:6px}</style>
+  </defs>
+  <rect width="1600" height="760" fill="#d8bf83"/><rect width="1600" height="760" fill="url(#cloth)"/>
+  <rect x="20" y="20" width="1560" height="720" fill="none" stroke="#17140f" stroke-width="5"/><rect x="35" y="35" width="1530" height="60" fill="url(#edge)"/><rect x="35" y="665" width="1530" height="60" fill="url(#edge)"/>
+  <text x="800" y="145" text-anchor="middle" class="small">HĒR FREMMAÞ MARTIN AND HIS GESTAS MǢRE GEBEORSCIPE</text>
+  <circle cx="1390" cy="176" r="48" class="red st"/><path d="m1390 103v-27m0 200v-27m73-73h27m-200 0h27m125-52 19-19m-142 142 19-19m104 0 19 19m-142-142 19 19" class="thread"/>
+  <!-- dancing guest -->
+  <g transform="translate(120 220) rotate(-5)"><ellipse cx="96" cy="70" rx="47" ry="55" class="skin st"/><text x="72" y="82" class="face">·ᴗ</text><path d="M48 122h96l30 205H20Z" class="red st"/><path d="M54 145-5 45M138 145l82-65M64 325l-20 150M131 325l38 150" class="thread"/><path d="m-16 54 11-9 11 9M210 88l10-8 10 8" class="thread"/><path d="M55 186h91M48 225h105M42 264h118" stroke="#d5a344" stroke-width="10"/></g>
+  <!-- harp player -->
+  <g transform="translate(430 235)"><ellipse cx="92" cy="58" rx="44" ry="52" class="skin st"/><text x="69" y="70" class="face">·ᴗ</text><path d="M48 108h88l31 195H17Z" class="blue st"/><path d="M54 132 0 230m129-98 51 94M57 302 41 450m91-148 22 148" class="thread"/><path d="M-8 216q86-103 187 5l-29 38H17Z" class="gold st"/><path d="m17 220 133 39M45 190l75 59M76 166l18 73" stroke="#17140f" stroke-width="4"/></g>
+  <!-- Martin at grill -->
+  <g transform="translate(750 205)"><ellipse cx="100" cy="65" rx="49" ry="58" class="skin st"/><path d="M58 45q42-59 87 4" class="blue st"/><text x="76" y="79" class="face">·ᴗ</text><path d="M49 121h101l31 213H18Z" class="gold st"/><text x="72" y="258" font-family="Georgia" font-size="100" fill="#98291f">M</text><path d="M56 143 2 247m142-104 104 67M62 333 50 477m85-144 29 144" class="thread"/><path d="m235 211 65-105m-47 112 69-91" class="thread"/>
+    <g transform="translate(260 258)"><path d="M0 0h230q-8 105-115 105T0 0Z" class="red st"/><path d="M42 101 20 225m168-124 25 124" class="thread"/><path d="M25-18h180" class="thread"/><path d="M55-42q20-38 40 0m35 0q20-38 40 0" fill="none" stroke="#173d52" stroke-width="9"/></g>
+  </g>
+  <!-- toasting pair -->
+  <g transform="translate(1240 255)"><g transform="rotate(4)"><ellipse cx="55" cy="53" rx="42" ry="49" class="skin st"/><text x="32" y="66" class="face">·ᴗ</text><path d="M16 102h78l23 174H-7Z" class="blue st"/><path d="M23 125-8 223m94-98 84-86M27 275l-9 135m65-135 19 135" class="thread"/><path d="m158 41 18-21 18 21v33h-36Z" class="red st"/></g><g transform="translate(190 16) rotate(-7)"><ellipse cx="52" cy="53" rx="42" ry="49" class="skin st"/><text x="29" y="66" class="face">·ᴗ</text><path d="M13 102h78l26 174H-10Z" class="red st"/><path d="M20 125-56 48m139 77 35 96M25 275l-12 135m68-135 16 135" class="thread"/><path d="m-66 49 18-21 18 21v33h-36Z" class="blue st"/></g></g>
+  <path d="M70 625q55-85 110 0t110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0 110 0" fill="none" stroke="#194157" stroke-width="7"/>
+  <g fill="#992d24" font-family="Georgia" font-size="50"><text x="80" y="645">❧</text><text x="390" y="645">♧</text><text x="700" y="645">❧</text><text x="1050" y="645">♧</text><text x="1410" y="645">❧</text></g>
+</svg>

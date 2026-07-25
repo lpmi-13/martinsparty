@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A definitely-not-Martin's-party invitation, stitched in the spirit of the Bayeux Tapestry.">
+  <title>Definitely Not Martin's Party</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="seal" href="#top" aria-label="Back to the top">M</a>
+    <p>One night only <span>•</span> One disputed host</p>
+    <a class="rsvp-link" href="#rsvp">RSVP ↘</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">An historically inaccurate gathering</p>
+        <h1>DEFINITELY NOT<br><em>MARTIN’S PARTY</em></h1>
+        <p class="decree">Except it is Martin’s party.<br>And he can grill if he wants to.</p>
+        <a class="cta" href="#rsvp"><span>Claim thy place</span><b>→</b></a>
+      </div>
+
+      <div class="tapestry-stage" aria-label="A playful tapestry scene of medieval partygoers dancing">
+        <div class="sun">✦</div>
+        <p class="stitched-caption">HIC SUNT HOMINES FESTIVI</p>
+        <div class="figures">
+          <div class="figure dancer-one" aria-hidden="true">
+            <i class="head"></i><i class="body"></i><i class="arm left"></i><i class="arm right"></i><i class="leg left"></i><i class="leg right"></i>
+          </div>
+          <div class="figure dancer-two" aria-hidden="true">
+            <i class="head"></i><i class="body"></i><i class="arm left"></i><i class="arm right"></i><i class="leg left"></i><i class="leg right"></i>
+          </div>
+          <div class="figure griller" aria-hidden="true">
+            <i class="head"></i><i class="body"></i><i class="arm left"></i><i class="arm right"></i><i class="leg left"></i><i class="leg right"></i><span class="fork">♆</span>
+          </div>
+          <div class="grill" aria-hidden="true"><span>≋</span></div>
+        </div>
+        <div class="ground"><span>❧</span><span>♧</span><span>❧</span><span>♧</span><span>❧</span></div>
+        <div class="border-pattern" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="details" aria-labelledby="details-title">
+      <div class="section-number">I.</div>
+      <div class="details-intro">
+        <p class="eyebrow">The royal particulars</p>
+        <h2 id="details-title">Feast. Frolic.<br>Make history.</h2>
+      </div>
+      <dl class="facts">
+        <div><dt>When</dt><dd>Saturday, August 16<br><span>From 4 o’clock ’til late</span></dd></div>
+        <div><dt>Where</dt><dd>Martin’s back garden<br><span>Follow the sound of revelry</span></dd></div>
+        <div><dt>Bring</dt><dd>A drink &amp; a tale<br><span>Chain mail strictly optional</span></dd></div>
+      </dl>
+    </section>
+
+    <section class="proclamation">
+      <p>“Let it be known throughout the land that Martin hath acquired a grill, and intends to use it.”</p>
+      <span>— The town crier, probably</span>
+    </section>
+
+    <section class="rsvp" id="rsvp">
+      <div>
+        <p class="eyebrow">Answer the summons</p>
+        <h2>Wilt thou<br>attend?</h2>
+      </div>
+      <form id="rsvp-form">
+        <label for="name">Thy name</label>
+        <input id="name" name="name" type="text" placeholder="e.g. Lady Susan" required>
+        <fieldset>
+          <legend>Choose thy fate</legend>
+          <label><input type="radio" name="reply" value="yes" checked><span>With bells on</span></label>
+          <label><input type="radio" name="reply" value="no"><span>Alas, nay</span></label>
+        </fieldset>
+        <button type="submit">Send word to Martin <b>→</b></button>
+        <p class="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><span>MMXXVI</span><p>Not organised by Martin whatsoever.</p><span>EST. 1066-ish</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>

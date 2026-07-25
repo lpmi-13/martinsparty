@@ -1,6 +1,6 @@
-# Definitely Not Martin's Party
+# Martin's Party — An Illustrated Chronicle
 
-A responsive, single-page party invitation inspired by the visual language of the Bayeux Tapestry. The playful party scene is drawn entirely with HTML and CSS.
+A responsive, single-page chronicle of Martin and his legendary garden party, inspired by the visual language of the Bayeux Tapestry and Anglo-Saxon manuscripts. The tapestry scenes are drawn entirely with HTML and CSS.
 
 ## Run locally
 

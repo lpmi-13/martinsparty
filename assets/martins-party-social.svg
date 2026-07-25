@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Martin’s Party — An Illustrated Chronicle</title>
+  <desc id="desc">A Bayeux-style tapestry of four partygoers gathered around Martin’s grill.</desc>
+  <defs>
+    <pattern id="cloth" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 2h8M2 0v8" fill="none" stroke="#806834" stroke-width=".75" opacity=".55"/></pattern>
+    <pattern id="stitch" width="48" height="24" patternUnits="userSpaceOnUse"><path d="M0 12 12 2l12 10L36 2l12 10" fill="none" stroke="#9b2d23" stroke-width="6"/></pattern>
+    <style>.ink{stroke:#17140f;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.skin{fill:#b9754b}.red{fill:#9b2d23}.blue{fill:#194157}.gold{fill:#c18c36}.title{font:700 66px Georgia,serif;fill:#9b2d23}.subtitle{font:700 24px Georgia,serif;fill:#194157;letter-spacing:2px}.date{font:700 28px Georgia,serif;fill:#17140f}.caption{font:700 18px Georgia,serif;fill:#17140f;letter-spacing:.4px}</style>
+  </defs>
+  <rect width="1200" height="630" fill="#d8bf83"/><rect width="1200" height="630" fill="url(#cloth)"/>
+  <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#17140f" stroke-width="5"/>
+  <rect x="34" y="26" width="1132" height="24" fill="url(#stitch)"/><rect x="34" y="574" width="1132" height="24" fill="url(#stitch)"/>
+  <text x="60" y="132" class="title">MARTIN’S PARTY</text><text x="64" y="178" class="subtitle">AN ILLUSTRATED CHRONICLE</text>
+  <text x="900" y="126" class="date">25 JULY 2026</text><text x="830" y="163" class="subtitle" font-size="17">ONE GRILL. GREAT LEGEND.</text>
+  <g transform="translate(190 300)"><circle r="28" class="skin"/><path d="M-34 33h68l16 112H-50Z" class="red ink"/><path d="m-28 55-37 50m93-50 37 45M-27 145l-11 60m65-60 13 60" fill="none" class="ink"/></g>
+  <g transform="translate(425 305)"><circle r="28" class="skin"/><path d="M-34 33h68l16 112H-50Z" class="blue ink"/><path d="m-28 55-37 50m93-50 37 45M-27 145l-11 60m65-60 13 60" fill="none" class="ink"/></g>
+  <g transform="translate(665 295)"><circle r="28" class="skin"/><path d="M-34 33h68l16 112H-50Z" class="gold ink"/><path d="m-28 55-37 50m93-50 37 45M-27 145l-11 60m65-60 13 60" fill="none" class="ink"/></g>
+  <g transform="translate(1010 305)"><circle r="28" class="skin"/><path d="M-34 33h68l16 112H-50Z" class="red ink"/><path d="m-28 55-37 50m93-50 37 45M-27 145l-11 60m65-60 13 60" fill="none" class="ink"/><path d="M-62 67h28v38h-28Zm124 0h28v38H62Z" class="blue ink"/></g>
+  <g class="ink"><path d="M715 426h150a75 75 0 0 1-150 0Z" class="red"/><path d="m735 470-15 70m125-70 15 70" fill="none"/></g>
+  <text x="115" y="570" class="caption">HERE FRIENDSHIP WAS THE TREASURE, AND THE GARDEN WAS THE HALL.</text>
+</svg>
